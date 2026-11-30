@@ -1,0 +1,6 @@
+{
+  "name": "LayarMatrix — Multi-Link Multi-Screen Video Wall",
+  "description": "Platform pemutar video multi-link 100 hingga 10.000 layar untuk YouTube Shorts, Facebook Reels, TikTok, Instagram Reels, Trends, dan Twitter/X View.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
